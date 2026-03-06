@@ -1,0 +1,10 @@
+/Users/zvwgvx/Antigravity/lan-mesh-room/target/x86_64-pc-windows-gnu/release/deps/anstyle_wincon-b53d54a5d6b5d28b.d: /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/lib.rs /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/ansi.rs /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/stream.rs /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/windows.rs
+
+/Users/zvwgvx/Antigravity/lan-mesh-room/target/x86_64-pc-windows-gnu/release/deps/libanstyle_wincon-b53d54a5d6b5d28b.rlib: /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/lib.rs /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/ansi.rs /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/stream.rs /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/windows.rs
+
+/Users/zvwgvx/Antigravity/lan-mesh-room/target/x86_64-pc-windows-gnu/release/deps/libanstyle_wincon-b53d54a5d6b5d28b.rmeta: /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/lib.rs /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/ansi.rs /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/stream.rs /Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/windows.rs
+
+/Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/lib.rs:
+/Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/ansi.rs:
+/Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/stream.rs:
+/Users/zvwgvx/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.11/src/windows.rs:

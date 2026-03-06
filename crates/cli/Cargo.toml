@@ -1,0 +1,20 @@
+[package]
+name = "lan-mesh-cli"
+description = "TUI client for LAN Mesh Room"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "lan-mesh-room"
+path = "src/main.rs"
+
+[dependencies]
+lan-mesh-core = { workspace = true }
+lan-mesh-network = { workspace = true }
+tokio = { workspace = true }
+clap = { workspace = true }
+ratatui = { workspace = true }
+crossterm = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }

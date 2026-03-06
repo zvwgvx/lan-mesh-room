@@ -1,0 +1,1 @@
+/Users/zvwgvx/Antigravity/lan-mesh-room/target/debug/liblan_mesh_core.rlib: /Users/zvwgvx/Antigravity/lan-mesh-room/crates/core/src/crypto.rs /Users/zvwgvx/Antigravity/lan-mesh-room/crates/core/src/lib.rs /Users/zvwgvx/Antigravity/lan-mesh-room/crates/core/src/message.rs /Users/zvwgvx/Antigravity/lan-mesh-room/crates/core/src/room.rs

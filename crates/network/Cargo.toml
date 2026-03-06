@@ -1,0 +1,13 @@
+[package]
+name = "lan-mesh-network"
+description = "UDP peer discovery and TCP P2P messaging"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+lan-mesh-core = { workspace = true }
+tokio = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+socket2 = { workspace = true }
+anyhow = { workspace = true }
